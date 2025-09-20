@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Known Issue",
+    "matchedStatuses": [
+      "failed"
+    ],
+    "matchedIssues": [
+      "ISSUE-123",
+      "BUG-.*"
+    ]
+  },
+  {
+    "name": "Assertion Failures",
+    "matchedStatuses": [
+      "failed"
+    ],
+    "matchMessages": [
+      "expected.*to be visible",
+      "expected.*to have value",
+      "expected.*to be checked",
+      "expected.*to be selected",
+      "expected.*to have length",
+      "expected.*to have text",
+      "Timed out retrying"
+    ]
+  },
+  {
+    "name": "Infrastructure / Flaky",
+    "matchedStatuses": [
+      "broken"
+    ],
+    "matchMessages": [
+      "timed out after",
+      "ECONNREFUSED",
+      "Protocol error"
+    ]
+  },
+  {
+    "name": "Test Issue",
+    "matchedStatuses": [
+      "skipped",
+      "pending"
+    ]
+  },
+  {
+    "name": "Product Bug",
+    "matchedStatuses": [
+      "failed"
+    ],
+    "matchMessages": [
+      "Error processing event queue",
+      "Cannot read properties of",
+      "zoid destroyed all components",
+      "Failed to execute 'observe'",
+      "Unsupported tag command"
+    ]
+  }
+]

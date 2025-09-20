@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+
+# Cypress cache
+cypress/cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+
+# VSCode settings
+.vscode/
+
+# Reports
+cypress/screenshots/
+cypress/videos/
+cypress/reports/
+allureports/
+allure-report/
+
+# Environment files (do not commit cypress env?)
+#cypress.env.json	

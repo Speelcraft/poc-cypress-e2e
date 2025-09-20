@@ -1,0 +1,41 @@
+import { defineConfig } from 'cypress';
+
+export default defineConfig({
+  e2e: {
+    baseUrl: (() => {
+      // Retrieve parameters from environment variables or from cypress.env.json
+      const env = process.env.ENV || Cypress.env('env') || 'prod';
+      const brand = process.env.BRAND || Cypress.env('brand') || 'skidoo';
+      const country = process.env.COUNTRY || Cypress.env('country') || 'us';
+      const language = process.env.LANGUAGE || Cypress.env('language') || 'en';
+      const credentials = Cypress.env('credentials') || { user: '', password: '' };
+
+      // For Can-Am, add an extra path (on-road or off-road)
+      let extraPath = '';
+      if (brand.toLowerCase() === 'can-am') {
+        const canamType = process.env.CANAM_TYPE || Cypress.env('canamType') || 'off-road';
+        extraPath = canamType + '/';
+      }
+      
+      // Construct the base URL with the pattern:
+      // "https://{user}:{password}@{env}-{brand}-shop.brp.com/{extraPath}{country}/{language}/"
+      const url = `https://${credentials.user}:${credentials.password}@${env}-${brand}-shop.brp.com/${extraPath}${country}/${language}/`;
+      return url;
+    })(),
+    specPattern: 'cypress/e2e/**/*.spec.ts',
+    supportFile: 'cypress/support/index.ts',
+    env: {
+      // Expose these values to your tests if needed
+      brand: process.env.BRAND || Cypress.env('brand') || 'ski-doo',
+      env: process.env.ENV || Cypress.env('env') || 'prod',
+      language: process.env.LANGUAGE || Cypress.env('language') || 'en',
+      country: process.env.COUNTRY || Cypress.env('country') || 'us',
+      credentials: Cypress.env('credentials') || {},
+      canamType: process.env.CANAM_TYPE || Cypress.env('canamType') || ''
+    },
+    setupNodeEvents(on, config) {
+      // Additional Node event listeners or plugin configurations can be added here.
+      return config;
+    }
+  }
+});

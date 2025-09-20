@@ -1,0 +1,6 @@
+{
+  "name": "Local CI",
+  "type": "cypress",
+  "url": "https://jenkins.mycompany.com/job/BRP-e2e/42/",
+  "id": "ci-stg3"
+}

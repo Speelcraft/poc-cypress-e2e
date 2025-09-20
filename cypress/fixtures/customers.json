@@ -1,0 +1,174 @@
+{
+    "united_states": {
+        "default": {
+            "shipping_information": {
+                "email": "user@example.com",
+                "first_name": "John",
+                "last_name": "Doe De",
+                "phone_number": "9999999999",
+                "street_address": "123 Main St",
+                "city": "Anytown",
+                "zip_code": "10007",
+                "region": "New York"
+            },
+            "credit_card": {
+                "cardholder_name": "John Doe De",
+                "number": "4111111111111111",
+                "expiration": "01/2031",
+                "cvv": "123"
+            }
+        },
+        "en": {
+            "shipping_information": {
+                "email": "user@example.com",
+                "first_name": "John",
+                "last_name": "Doe En",
+                "phone_number": "",
+                "street_address": "123 Main St",
+                "city": "Anytown",
+                "zip_code": "10007",
+                "region": "New York"
+            },
+            "credit_card": {
+                "cardholder_name": "John Doe En",
+                "number": "4111111111111111",
+                "expiration": "01/2031",
+                "cvv": "123"
+            },
+            "ski-doo": {
+                "simple_product": "ski-doo-linq-1-3-us-gal-5-l-deep-snow-seat-bag-860201274.html",
+                "simple_product_list": "accessories/linq-racks-bags-storage.html",
+                "configurable_product": "ski-doo-womens-insulated-absolute-0-jacket-440946.html",
+                "configurable_product_list": "clothing-gear/women-apparel.html"
+            },
+            "sea-doo": {
+                "simple_product": "thermal-insert-for-linq-26-us-gal-10-l-modular-cargo-box-219401110.html",
+                "simple_product_list": "accessories/personal-watercraft-accessories.html",
+                "configurable_product": "sea-doo-womens-short-sleeve-performance-rashguard-454682.html",
+                "configurable_product_list": "clothing-gear/women-apparel.html"
+            },
+            "can-am": {
+                "off-road": {
+                    "simple_product": "hanging-storage-box-kit-can-am-defender-715005449.html",
+                    "simple_product_list": "accessories/sxs-accessories/linq-bags-racks-cargo.html",
+                    "configurable_product": "mens-can-am-performance-jogger-454630.html",
+                    "configurable_product_list": "clothing-gear/men-apparel.html"
+                },
+                "on-road": {
+                    "simple_product": "passenger-backrest-can-am-spyder-219401130.html",
+                    "simple_product_list": "accessories/3-wheels-accessories/spyder-accessories.html",
+                    "configurable_product": "mens-can-am-signature-crew-fleece-454641.html",
+                    "configurable_product_list": "clothing-gear.html"
+                }
+            }
+        }
+    },
+    "canada": {
+        "default": {
+            "shipping_information": {
+                "email": "user@example.com",
+                "first_name": "Jean",
+                "last_name": "Dupont De",
+                "phone_number": "9999999999",
+                "street_address": "Street 1",
+                "city": "Toronto",
+                "zip_code": "M1R0E9",
+                "region": "Ontario"
+            },
+            "credit_card": {
+                "cardholder_name": "Jean Dupont De",
+                "number": "4111111111111111",
+                "expiration": "01/2031",
+                "cvv": "123"
+            }
+        },
+        "en": {
+            "shipping_information": {
+                "email": "user@example.com",
+                "first_name": "Jean",
+                "last_name": "Dupont En",
+                "phone_number": "",
+                "street_address": "123 Canada St",
+                "city": "Toronto",
+                "zip_code": "M1R0E9",
+                "region": "Ontario"
+            },
+            "credit_card": {
+                "cardholder_name": "Jean Dupont En",
+                "number": "4111111111111111",
+                "expiration": "01/2031",
+                "cvv": "123"
+            },
+            "ski-doo": {
+                "simple_product": "ski-doo-linq-1-3-us-gal-5-l-deep-snow-seat-bag-860201274.html",
+                "simple_product_list": "accessories/linq-racks-bags-storage.html",
+                "configurable_product": "ski-doo-womens-insulated-absolute-0-jacket-440946.html",
+                "configurable_product_list": "clothing-gear/men-apparel.html"
+            },
+            "sea-doo": {
+                "simple_product": "thermal-insert-for-linq-26-us-gal-10-l-modular-cargo-box-219401110.html",
+                "simple_product_list": "accessories/personal-watercraft-accessories/linq-bags-storage-racks.html",
+                "configurable_product": "sea-doo-womens-short-sleeve-performance-rashguard-454682.html",
+                "configurable_product_list": "clothing-gear/men-apparel.html"
+            },
+            "can-am": {
+                "off-road": {
+                    "simple_product": "hanging-storage-box-kit-can-am-defender-715005449.html",
+                    "simple_product_list": "accessories/atv-accessories.html",
+                    "configurable_product": "mens-can-am-performance-jogger-454630.html",
+                    "configurable_product_list": "clothing-gear.html"
+                },
+                "on-road": {
+                    "simple_product": "passenger-backrest-can-am-spyder-219401130.html",
+                    "simple_product_list": "accessories/3-wheels-accessories/spyder-accessories/linq-cargo-storage.html",
+                    "configurable_product": "mens-can-am-signature-crew-fleece-454641.html",
+                    "configurable_product_list": "clothing-gear.html"
+                }
+            }
+        },
+        "fr": {
+            "shipping_information": {
+                "email": "user@example.com",
+                "first_name": "Jean",
+                "last_name": "Dupont Fr",
+                "phone_number": "",
+                "street_address": "123 Rue Canada",
+                "city": "Montréal",
+                "zip_code": "H2X1Y4",
+                "region": "Québec"
+            },
+            "credit_card": {
+                "cardholder_name": "Jean Dupont Fr",
+                "number": "4111111111111111",
+                "expiration": "01/2031",
+                "cvv": "123"
+            },
+            "ski-doo": {
+                "simple_product": "sac-hors-piste-pour-siege-linq-skidoo-5-l-860201274.html",
+                "simple_product_list": "accessoires/linq-porte-bagages-sacs-rangement.html",
+                "configurable_product": "manteau-ski-doo-absolute-0-isole-pour-femme-440946.html",
+                "configurable_product_list": "vetements-equipement/vetements-hommes.html"
+            },
+            "sea-doo": {
+                "simple_product": "doublure-thermique-pour-boite-modulaire-linq-10-l-219401110.html",
+                "simple_product_list": "accessoires/accessoires-motomarine/linq-sacs-supports-rangements.html",
+                "configurable_product": "maillot-de-protection-a-manches-courtes-performance-pour-femme-sea-doo-454682.html",
+                "configurable_product_list": "vetements-equipement/vetements-femmes.html"
+            },
+            "can-am": {
+                "off-road": {
+                    "simple_product": "ensemble-pour-boite-de-rangement-can-am-defender-715005449.html",
+                    "simple_product_list": "accessoires/accessoires-vtt.html",
+                    "configurable_product": "pantalon-de-jogging-performance-can-am-pour-homme-454630.html",
+                    "configurable_product_list": "vetements-equipement.html"
+                },
+                "on-road": {
+                    "simple_product": "dossier-passager-can-am-spyder-219401130.html",
+                    "simple_product_list": "accessoires/accessoires-3-roues/accessoires-spyder.html",
+                    "configurable_product": "pull-en-molleton-signature-can-am-pour-homme-454641.html",
+                    "configurable_product_list": "vetements-equipement.html"
+                }
+            }
+        }
+    }
+}
